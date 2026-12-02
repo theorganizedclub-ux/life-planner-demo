@@ -6,8 +6,8 @@
 <meta name="color-scheme" content="dark light">
 <title>Life Planner</title>
 <meta name="description" content="A calm life planner for ADHD brains, for the days that don't go to plan.">
-<link rel="icon" href="./icons/icon-192.png?v=8f6fdad">
-<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png?v=8f6fdad">
+<link rel="icon" href="./icons/icon-192.png?v=202612021629">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png?v=202612021629">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Life Planner">
@@ -1983,6 +1983,24 @@ button.fitrow__title:hover{text-decoration:underline;}
 :is([data-palette="ocean"],[data-palette="forest"],[data-palette="sunset"],[data-palette="lavender"],[data-palette="nordic"]) .summary>.stat:nth-child(4){--hue:var(--mon-7);}
 :is([data-palette="ocean"],[data-palette="forest"],[data-palette="sunset"],[data-palette="lavender"],[data-palette="nordic"]) .summary>.stat:nth-child(5){--hue:var(--mon-9);}
 :is([data-palette="ocean"],[data-palette="forest"],[data-palette="sunset"],[data-palette="lavender"],[data-palette="nordic"]) .summary>.stat:nth-child(6){--hue:var(--mon-11);}
+.palprev--rainbow{--pv-1:oklch(0.929 0.035 256);--pv-2:oklch(0.929 0.042 150);--pv-3:oklch(0.930 0.042 322);--pv-4:oklch(0.930 0.041 53);--pv-5:oklch(0.931 0.042 230);--pv-banner:oklch(0.929 0.035 256);--pv-banner2:oklch(0.930 0.042 351);}
+[data-theme="dark"] .palprev--rainbow{--pv-1:oklch(0.810 0.062 261);--pv-2:oklch(0.810 0.063 150);--pv-3:oklch(0.809 0.062 322);--pv-4:oklch(0.809 0.062 51);--pv-5:oklch(0.811 0.061 231);--pv-banner:oklch(0.810 0.062 261);--pv-banner2:oklch(0.810 0.062 352);}
+@media (prefers-color-scheme:dark){[data-theme="auto"] .palprev--rainbow{--pv-1:oklch(0.810 0.062 261);--pv-2:oklch(0.810 0.063 150);--pv-3:oklch(0.809 0.062 322);--pv-4:oklch(0.809 0.062 51);--pv-5:oklch(0.811 0.061 231);--pv-banner:oklch(0.810 0.062 261);--pv-banner2:oklch(0.810 0.062 352);}}
+.palprev--ocean{--pv-1:oklch(0.800 0.085 262);--pv-2:oklch(0.829 0.078 245);--pv-3:oklch(0.858 0.070 228);--pv-4:oklch(0.887 0.063 211);--pv-5:oklch(0.916 0.056 194);--pv-banner:oklch(0.800 0.085 262);--pv-banner2:oklch(0.829 0.078 245);}
+[data-theme="dark"] .palprev--ocean{--pv-1:oklch(0.700 0.085 262);--pv-2:oklch(0.729 0.080 245);--pv-3:oklch(0.758 0.076 228);--pv-4:oklch(0.787 0.071 211);--pv-5:oklch(0.816 0.067 194);--pv-banner:oklch(0.700 0.085 262);--pv-banner2:oklch(0.729 0.080 245);}
+@media (prefers-color-scheme:dark){[data-theme="auto"] .palprev--ocean{--pv-1:oklch(0.700 0.085 262);--pv-2:oklch(0.729 0.080 245);--pv-3:oklch(0.758 0.076 228);--pv-4:oklch(0.787 0.071 211);--pv-5:oklch(0.816 0.067 194);--pv-banner:oklch(0.700 0.085 262);--pv-banner2:oklch(0.729 0.080 245);}}
+.palprev--forest{--pv-1:oklch(0.800 0.081 155);--pv-2:oklch(0.829 0.074 140);--pv-3:oklch(0.858 0.067 125);--pv-4:oklch(0.887 0.060 110);--pv-5:oklch(0.916 0.053 95);--pv-banner:oklch(0.800 0.081 155);--pv-banner2:oklch(0.829 0.074 140);}
+[data-theme="dark"] .palprev--forest{--pv-1:oklch(0.700 0.081 155);--pv-2:oklch(0.729 0.076 140);--pv-3:oklch(0.758 0.072 125);--pv-4:oklch(0.787 0.068 110);--pv-5:oklch(0.816 0.063 95);--pv-banner:oklch(0.700 0.081 155);--pv-banner2:oklch(0.729 0.076 140);}
+@media (prefers-color-scheme:dark){[data-theme="auto"] .palprev--forest{--pv-1:oklch(0.700 0.081 155);--pv-2:oklch(0.729 0.076 140);--pv-3:oklch(0.758 0.072 125);--pv-4:oklch(0.787 0.068 110);--pv-5:oklch(0.816 0.063 95);--pv-banner:oklch(0.700 0.081 155);--pv-banner2:oklch(0.729 0.076 140);}}
+.palprev--sunset{--pv-1:oklch(0.800 0.089 0);--pv-2:oklch(0.829 0.082 17);--pv-3:oklch(0.858 0.074 35);--pv-4:oklch(0.887 0.066 52);--pv-5:oklch(0.916 0.059 69);--pv-banner:oklch(0.800 0.089 0);--pv-banner2:oklch(0.829 0.082 17);}
+[data-theme="dark"] .palprev--sunset{--pv-1:oklch(0.700 0.089 0);--pv-2:oklch(0.729 0.084 17);--pv-3:oklch(0.758 0.080 35);--pv-4:oklch(0.787 0.075 52);--pv-5:oklch(0.816 0.070 69);--pv-banner:oklch(0.700 0.089 0);--pv-banner2:oklch(0.729 0.084 17);}
+@media (prefers-color-scheme:dark){[data-theme="auto"] .palprev--sunset{--pv-1:oklch(0.700 0.089 0);--pv-2:oklch(0.729 0.084 17);--pv-3:oklch(0.758 0.080 35);--pv-4:oklch(0.787 0.075 52);--pv-5:oklch(0.816 0.070 69);--pv-banner:oklch(0.700 0.089 0);--pv-banner2:oklch(0.729 0.084 17);}}
+.palprev--lavender{--pv-1:oklch(0.800 0.085 330);--pv-2:oklch(0.829 0.078 316);--pv-3:oklch(0.858 0.070 302);--pv-4:oklch(0.887 0.063 287);--pv-5:oklch(0.916 0.056 273);--pv-banner:oklch(0.800 0.085 330);--pv-banner2:oklch(0.829 0.078 316);}
+[data-theme="dark"] .palprev--lavender{--pv-1:oklch(0.700 0.085 330);--pv-2:oklch(0.729 0.080 316);--pv-3:oklch(0.758 0.076 302);--pv-4:oklch(0.787 0.071 287);--pv-5:oklch(0.816 0.067 273);--pv-banner:oklch(0.700 0.085 330);--pv-banner2:oklch(0.729 0.080 316);}
+@media (prefers-color-scheme:dark){[data-theme="auto"] .palprev--lavender{--pv-1:oklch(0.700 0.085 330);--pv-2:oklch(0.729 0.080 316);--pv-3:oklch(0.758 0.076 302);--pv-4:oklch(0.787 0.071 287);--pv-5:oklch(0.816 0.067 273);--pv-banner:oklch(0.700 0.085 330);--pv-banner2:oklch(0.729 0.080 316);}}
+.palprev--nordic{--pv-1:oklch(0.800 0.032 250);--pv-2:oklch(0.829 0.030 217);--pv-3:oklch(0.858 0.027 185);--pv-4:oklch(0.887 0.024 152);--pv-5:oklch(0.916 0.021 119);--pv-banner:oklch(0.800 0.032 250);--pv-banner2:oklch(0.829 0.030 217);}
+[data-theme="dark"] .palprev--nordic{--pv-1:oklch(0.700 0.032 250);--pv-2:oklch(0.729 0.031 217);--pv-3:oklch(0.758 0.029 185);--pv-4:oklch(0.787 0.027 152);--pv-5:oklch(0.816 0.025 119);--pv-banner:oklch(0.700 0.032 250);--pv-banner2:oklch(0.729 0.031 217);}
+@media (prefers-color-scheme:dark){[data-theme="auto"] .palprev--nordic{--pv-1:oklch(0.700 0.032 250);--pv-2:oklch(0.729 0.031 217);--pv-3:oklch(0.758 0.029 185);--pv-4:oklch(0.787 0.027 152);--pv-5:oklch(0.816 0.025 119);--pv-banner:oklch(0.700 0.032 250);--pv-banner2:oklch(0.729 0.031 217);}}
 .petgrid,.dopagrid,.rgrid,.ggrid,.wheelgrid,.winsgrid,.jboard,.aisles,.lookgrid,.dumplist--page,.fngrid,.fitcols--auto,.fitboxes,.vhgrid,.kplaces{display:block;column-gap:var(--colgap,var(--sp-4));}
 .petgrid{columns:22rem;} .dopagrid{columns:260px;--colgap:var(--sp-7);} .rgrid,.ggrid{columns:260px;--colgap:var(--sp-7);}
 .ggrid.tripgrid{display:grid;columns:auto;}
@@ -2100,6 +2118,19 @@ input[type="checkbox"]:checked{background:var(--tick,var(--good));border-color:v
 .win,.mealslot__prep.is-done{color:var(--tick,var(--good));}
 .twelvebox--done{background:color-mix(in srgb,var(--tick,var(--good)) 30%,var(--raised));}
 .chip--good{border-color:var(--tick,var(--good));}
+.palpick{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,9.5rem),1fr));gap:var(--sp-3);}
+.choice.palchoice{display:grid;gap:var(--sp-2);padding:var(--sp-3);border-radius:var(--r-md);align-items:stretch;min-height:0;}
+.palchoice__label{display:inline-flex;align-items:center;gap:var(--sp-2);}
+.palprev{display:grid;gap:4px;padding:6px;border-radius:var(--r-sm,6px);background:var(--ground);border:1px solid var(--line);}
+.palprev__banner{height:0.9rem;border-radius:4px;background:linear-gradient(90deg,var(--pv-banner),var(--pv-banner2));}
+.palprev__tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;}
+.palprev__tile{height:1.4rem;border-radius:3px;}
+.palprev__tile--1{background:var(--pv-1);} .palprev__tile--2{background:var(--pv-2);} .palprev__tile--3{background:var(--pv-3);}
+.palprev__tile--4{background:var(--pv-4);} .palprev__tile--5{background:var(--pv-5);}
+.palprev__btn{justify-self:end;width:2.4rem;height:0.8rem;border-radius:var(--r-pill);background:color-mix(in oklch,var(--pv-1) 50%,var(--ink));}
+@supports (color:oklch(from white l c h)){.palprev__btn{background:oklch(from var(--pv-1) 0.52 clamp(0.035,calc(c * 2.3),0.13) h);}
+[data-theme="dark"] .palprev__btn{background:oklch(from var(--pv-1) 0.82 max(calc(c * 1.3),0.03) h);}}
+[data-theme="dark"] .palprev :is(.palprev__tile,.palprev__banner){filter:saturate(0.7) brightness(0.55);}
 </style>
 <script>
 // Theme and text size are read before first paint, so there is never a flash
@@ -3092,7 +3123,7 @@ const FINANCE_STRINGS = {
 'fn.db.every.monthly': 'Every month',
 'fn.db.every.fortnightly': 'Every two weeks',
 'fn.db.every.weekly': 'Every week',
-'fn.db.rateBody': 'Put 0 for a debt with no interest.',
+'fn.db.rateBody': 'Interest is added each month, on the day of the month you entered the balance. Put 0 for a debt with no interest, like a 0% instalment plan.',
 'fn.db.card': 'This is a credit card I still use',
 'fn.db.cardBody': 'What you spend on it can be added to the debt with Add a charge.',
 'fn.db.hold': 'How the minimum comes off Left to spend',
@@ -3103,7 +3134,7 @@ const FINANCE_STRINGS = {
 'fn.db.holdBody.spread': 'Held back bit by bit between one payment and the next, so it never lands as a lump.',
 'fn.db.holdBody.now': 'The whole next minimum is kept out of today’s number now, even if it is after payday.',
 'fn.db.autopay': 'Autopay',
-'fn.db.autopayBody': 'The minimum is paid automatically. It is still held back from the number until its date, and logs itself as paid on that date.',
+'fn.db.autopayBody': 'The minimum is paid automatically. It is still held back from the number until its date, and logs itself as paid on that date, out of the Pay from account.',
 'fn.db.save': 'Save debt',
 'fn.db.saved': '{name} saved',
 'fn.db.cardInUse': 'Card in use',
@@ -3286,7 +3317,7 @@ const FINANCE_STRINGS = {
 'fn.ac.before': 'Before that',
 'fn.ac.changeLabel': 'Change',
 'fn.ac.lastChecked': 'Last checked',
-'fn.ac.note': 'A balance follows what you log against the account: spends, money in and transfers. Adjust balance sets it to what your bank says. Nothing here moves your Left to spend.',
+'fn.ac.note': 'A balance follows what you log against the account: spends, money in, bills, debt payments and transfers. Adjust balance sets it to what your bank says. Nothing here moves your Left to spend.',
 'fn.ac.boxHave': 'IN YOUR ACCOUNTS',
 'fn.ac.boxOwe': 'WHAT YOU OWE',
 'fn.ac.boxNet': 'NET',
@@ -3518,6 +3549,22 @@ const FINANCE_STRINGS = {
 'fn.db.hKind.start': 'Start',
 'fn.db.hKind.payment': 'Paid',
 'fn.db.hKind.charge': 'Charge',
+'fn.db.hKind.interest': 'Interest',
+'fn.db.hKind.card': 'Card spend',
+'fn.db.hKind.refund': 'Refund',
+'fn.db.hInterest': 'Interest added',
+'fn.db.payFrom': 'Pay from',
+'fn.db.payFromBody': 'Payments come out of this account, autopay too.',
+'fn.db.paidFrom': 'Paid from',
+'fn.db.noAccount': 'No account',
+'fn.db.cardAcct': 'Card account (optional)',
+'fn.db.cardAcctBody': 'Only when this debt is the whole balance of that card. The two then stay in step: what you spend on the card adds to this debt, and payments land on the card. Do not link an instalment plan that is only part of a card.',
+'fn.db.cardBal': 'Which balance is right?',
+'fn.db.cardBalBody': 'Both will show this amount after linking.',
+'fn.db.cardBalCard': 'The card account\'s: {amount}',
+'fn.db.cardBalDebt': 'This debt\'s: {amount}',
+'fn.db.cardAcctNone': 'Not linked',
+'fn.ac.hKind.debt': 'Debt payment',
 'fn.db.hRemove': 'Remove the {amount} on {when}',
 'fn.db.hRemovedPay': 'Payment removed',
 'fn.db.hRemovedCharge': 'Charge removed',
@@ -4253,6 +4300,9 @@ const BASE_STRINGS = {
 'look.theme.auto': 'Match my device',
 'look.theme.contrast': 'High contrast',
 'look.palette': 'Colours',
+'onb.lookTitle': 'How should it look?',
+'onb.lookLede': 'Pick light or dark, and the colours you like. The planner changes as you pick.',
+'onb.lookLater': 'You can change this any time in Settings > Look.',
 'look.palette.rainbow': 'Pastel rainbow',
 'look.palette.ocean': 'Ocean',
 'look.palette.forest': 'Forest',
@@ -6591,61 +6641,6 @@ path.setAttribute('stroke-linecap', 'round');
 svg.appendChild(path);
 return svg;
 }
-let toastTimer = null;
-let toastHost = null;
-function host() {
-if (!toastHost) {
-toastHost = el('div', { class: 'toast-host', role: 'status', 'aria-live': 'polite' });
-document.body.appendChild(toastHost);
-}
-return toastHost;
-}
-let toastUndo = null;
-document.addEventListener('keydown', (e) => {
-if (!toastUndo || !(e.ctrlKey || e.metaKey) || e.altKey || e.shiftKey || (e.key !== 'z' && e.key !== 'Z')) return;
-const tgt = e.target;
-if (tgt && (tgt.isContentEditable || /^(TEXTAREA|SELECT)$/.test(tgt.tagName) || (tgt.tagName === 'INPUT' && !/^(checkbox|radio|button|submit|range|color)$/.test(tgt.type)))) return;
-e.preventDefault();
-toastUndo();
-});
-function toast(message, { undo, action } = {}) {
-const box = host();
-clear(box);
-toastUndo = null;
-if (toastTimer) clearTimeout(toastTimer);
-const card = el('div', { class: 'toast' }, [el('span', { class: 'toast__text', text: message })]);
-let paused = false;
-const close = () => { clear(box); toastTimer = null; toastUndo = null; };
-const arm = () => {
-if (toastTimer) clearTimeout(toastTimer);
-toastTimer = setTimeout(() => { if (!paused) close(); }, 10000);
-};
-if (undo) {
-const run = () => { toastUndo = null; undo(); clear(box); toast(t('undo.done')); };
-toastUndo = run;
-card.appendChild(el('button', {
-class: 'btn btn--quiet toast__undo', type: 'button', text: t('undo.undo'), title: t('undo.shortcut'),
-onClick: run,
-}));
-}
-if (action) {
-card.appendChild(el('button', { class: 'btn btn--quiet toast__undo', type: 'button', text: action.label, onClick: () => { clear(box); action.run(); } }));
-}
-card.addEventListener('pointerenter', () => { paused = true; });
-card.addEventListener('pointerleave', () => { paused = false; arm(); });
-card.addEventListener('focusin', () => { paused = true; });
-card.addEventListener('focusout', () => { paused = false; arm(); });
-box.appendChild(card);
-arm();
-}
-function download(name, text, type = 'application/json') {
-const blob = new Blob([text], { type });
-const url = URL.createObjectURL(blob);
-const link = el('a', { href: url, download: name, class: 'visually-hidden' });
-document.body.appendChild(link);
-link.click();
-setTimeout(() => { URL.revokeObjectURL(url); link.remove(); }, 1000);
-}
 const pad = (n) => String(n).padStart(2, '0');
 function todayFrom(date = new Date()) {
 return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
@@ -8159,7 +8154,9 @@ const n = Math.round(Number(v));
 return Math.max(signed ? -1e11 : 0, Math.min(1e11, n));
 };
 const fnIcon = (v) => fnText(v, 16);
-const fnEntries = (v, max) => fnList(v).filter((x) => x.id && isFnDay(x.day) && Number.isFinite(Number(x.cents))).map((x) => ({ id: String(x.id), day: x.day, cents: Math.round(Number(x.cents)) })).slice(0, max);
+const fnAt = (x, src) => (src && Number.isFinite(src.at) && src.at > 0 ? { ...x, at: Math.round(src.at) } : x);
+const stampAt = () => Date.now();
+const fnEntries = (v, max) => fnList(v).filter((x) => x.id && isFnDay(x.day) && Number.isFinite(Number(x.cents))).map((x) => fnAt({ id: String(x.id), day: x.day, cents: Math.round(Number(x.cents)) }, x)).slice(0, max);
 const ACCOUNT_KINDS = ['checking', 'savings', 'cash', 'credit', 'investment', 'other'];
 const ACCOUNT_ICONS = { checking: '🏦', savings: '🐷', cash: '💵', credit: '💳', investment: '📈', other: '👛' };
 const WISH_WAITS = [1, 3, 7, 14, 30];
@@ -8188,6 +8185,7 @@ note: fnText(f.note, 80),
 incomeId: f.incomeId ? String(f.incomeId) : null,
 due: f.incomeId ? fnDay(f.due) : null,
 acctId: f.acctId ? String(f.acctId) : null,
+...(Number.isFinite(f.at) && f.at > 0 ? { at: Math.round(f.at) } : {}),
 };
 }
 function makeAccount(f, { id }) {
@@ -8206,24 +8204,42 @@ name: fnText(f.name, 60),
 kind,
 startCents,
 startDay,
-checks: checks.map((x) => ({ id: String(x.id), day: x.day, cents: Math.max(-1e11, Math.min(1e11, x.cents)) })),
+checks: checks.map((x) => fnAt({ id: String(x.id), day: x.day, cents: Math.max(-1e11, Math.min(1e11, x.cents)) }, x)),
 notes: fnText(f.notes, 300),
 closed: !!f.closed,
 };
 }
+function defaultAcctId(state) {
+const open = (state.finance.accounts || []).filter((a) => !a.closed);
+return ((open.find((a) => a.kind === 'checking') || open[0]) || {}).id || null;
+}
+function billAcctId(state, b) {
+return b.acctId && (state.finance.accounts || []).some((a) => a.id === b.acctId) ? b.acctId : defaultAcctId(state);
+}
 function accountState(state, a) {
-const after = (d) => !a.startDay || (d && d > a.startDay);
+const after = (d) => !a.startDay || (d && d >= a.startDay);
 const ev = [];
-for (const s of state.money.left.spends) if (s.acctId === a.id && after(s.day)) ev.push({ kind: s.cents < 0 ? 'refund' : 'spend', id: s.id, day: s.day, cents: -s.cents, note: s.note, catId: s.catId || null, envId: s.envId || null });
-for (const r of state.finance.received) if (r.acctId === a.id && after(r.day)) ev.push({ kind: 'in', id: r.id, day: r.day, cents: r.cents, note: r.note });
-for (const b of state.money.bills || []) if (b.acctId === a.id && b.amountCents) (b.paidOn || []).forEach((on, i) => { const day = on || b.paid[i]; if (after(day)) ev.push({ kind: 'bill', id: `${b.id}:${b.paid[i]}`, day, cents: -b.amountCents, note: b.name }); });
+for (const s of state.money.left.spends) if (s.acctId === a.id && after(s.day)) ev.push({ kind: s.cents < 0 ? 'refund' : 'spend', id: s.id, day: s.day, at: s.at, cents: -s.cents, note: s.note, catId: s.catId || null, envId: s.envId || null });
+for (const r of state.finance.received) if (r.acctId === a.id && after(r.day)) ev.push({ kind: 'in', id: r.id, day: r.day, at: r.at, cents: r.cents, note: r.note });
+for (const b of state.money.bills || []) if (b.amountCents && billAcctId(state, b) === a.id) (b.paid || []).forEach((due, i) => { const day = (b.paidOn && b.paidOn[i]) || due; if (after(day)) ev.push({ kind: 'bill', id: `${b.id}:${due}`, day, cents: -b.amountCents, note: b.name }); });
 for (const tr of state.finance.transfers) {
 if (!after(tr.day)) continue;
-if (tr.fromId === a.id) ev.push({ kind: 'transfer', id: tr.id, day: tr.day, cents: -tr.cents, otherId: tr.toId, dir: 'to', note: tr.note });
-if (tr.toId === a.id) ev.push({ kind: 'transfer', id: tr.id, day: tr.day, cents: tr.cents, otherId: tr.fromId, dir: 'from', note: tr.note });
+if (tr.fromId === a.id) ev.push({ kind: 'transfer', id: tr.id, day: tr.day, at: tr.at, cents: -tr.cents, otherId: tr.toId, dir: 'to', note: tr.note });
+if (tr.toId === a.id) ev.push({ kind: 'transfer', id: tr.id, day: tr.day, at: tr.at, cents: tr.cents, otherId: tr.fromId, dir: 'from', note: tr.note });
 }
-for (const c of a.checks) ev.push({ kind: 'check', id: c.id, day: c.day, set: c.cents });
-ev.sort((x, y) => (x.day < y.day ? -1 : x.day > y.day ? 1 : (x.kind === 'check') - (y.kind === 'check')));
+for (const d of state.finance.debts || []) for (const p of d.payments || []) {
+if (p.kind === 'refund' || !after(p.day)) continue;
+if (p.acctId === a.id) ev.push({ kind: 'debt', id: p.id, day: p.day, at: p.at, cents: -p.cents, note: d.name });
+if (d.cardAcctId === a.id && p.acctId !== a.id) ev.push({ kind: 'debt', id: `${p.id}:card`, day: p.day, at: p.at, cents: p.cents, note: d.name });
+}
+for (const c of a.checks) ev.push({ kind: 'check', id: c.id, day: c.day, at: c.at, set: c.cents });
+const isCheck = (e) => e.kind === 'check';
+ev.sort((x, y) => {
+if (x.day !== y.day) return x.day < y.day ? -1 : 1;
+if (isCheck(x) === isCheck(y)) return 0;
+if (x.at && y.at && x.at !== y.at) return x.at - y.at;
+return isCheck(x) - isCheck(y);
+});
 let bal = a.startCents || 0;
 let inC = 0; let outC = 0; let fixed = 0;
 for (const e of ev) {
@@ -8279,8 +8295,14 @@ balanceCents: fnCents(f.balanceCents) || 0,
 minCents: fnCents(f.minCents),
 ratePct: Number.isFinite(rate) && rate > 0 ? Math.min(100, Math.round(rate * 100) / 100) : 0,
 nextDue: fnDay(f.nextDue),
-payments: fnEntries(f.payments, FN_LIMITS.entries).filter((x) => x.cents > 0).map((x) => ({ ...x, due: fnDay((fnList(f.payments).find((y) => String(y.id) === x.id) || {}).due) })),
-charges: fnEntries(f.charges, FN_LIMITS.entries).filter((x) => x.cents > 0).map((x) => ({ ...x, note: fnText((fnList(f.charges).find((y) => String(y.id) === x.id) || {}).note, 80) })),
+payments: fnEntries(f.payments, FN_LIMITS.entries).filter((x) => x.cents > 0).map((x) => {
+const raw = fnList(f.payments).find((y) => String(y.id) === x.id) || {};
+return { ...x, due: fnDay(raw.due), ...(raw.acctId ? { acctId: String(raw.acctId) } : {}), ...(raw.kind === 'refund' ? { kind: 'refund', spendId: String(raw.spendId || '') } : {}) };
+}),
+charges: fnEntries(f.charges, FN_LIMITS.entries).filter((x) => x.cents > 0).map((x) => {
+const raw = fnList(f.charges).find((y) => String(y.id) === x.id) || {};
+return { ...x, note: fnText(raw.note, 80), ...(raw.kind === 'interest' ? { kind: 'interest' } : raw.kind === 'card' ? { kind: 'card', spendId: String(raw.spendId || '') } : {}) };
+}),
 startDay: fnDay(f.startDay),
 startCents: fnCents(f.startCents),
 minType: f.minType === 'percent' ? 'percent' : 'fixed',
@@ -8291,6 +8313,12 @@ card: !!f.card,
 hold: DEBT_HOLDS.includes(f.hold) ? f.hold : 'due',
 autopay: !!f.autopay,
 autoDeclined: (Array.isArray(f.autoDeclined) ? f.autoDeclined : []).filter(isFnDay).slice(0, 24),
+payFromId: f.payFromId ? String(f.payFromId) : null,
+cardAcctId: f.cardAcctId ? String(f.cardAcctId) : null,
+linkDay: fnDay(f.linkDay),
+linkAt: Number.isFinite(f.linkAt) && f.linkAt > 0 ? Math.round(f.linkAt) : null,
+linkV: f.linkV === 2 ? 2 : null,
+interestNext: fnDay(f.interestNext),
 };
 if (d.startCents === null) {
 d.startCents = Math.max(0, d.balanceCents + d.payments.reduce((n, p) => n + p.cents, 0) - d.charges.reduce((n, c) => n + c.cents, 0));
@@ -8325,7 +8353,7 @@ if (!Number.isFinite(x.startCents)) {
 const last = a.checks.length ? a.checks[a.checks.length - 1] : null;
 const since = last ? last.day : a.startDay;
 let moved = 0;
-for (const tr of fnList(f.transfers)) if (tr && tr.day && (!since || tr.day > since)) { if (tr.fromId === a.id) moved -= tr.cents || 0; if (tr.toId === a.id) moved += tr.cents || 0; }
+for (const tr of fnList(f.transfers)) if (tr && tr.day && (!since || tr.day > since || (!last && tr.day === since))) { if (tr.fromId === a.id) moved -= tr.cents || 0; if (tr.toId === a.id) moved += tr.cents || 0; }
 if (moved) { if (last) last.cents -= moved; else a.startCents -= moved; }
 }
 return a;
@@ -8342,7 +8370,7 @@ accounts,
 envelopes,
 envelopeMoves: fnList(f.envelopeMoves).map((x) => makeEnvelopeMove(x, { id: x.id })).filter((x) => x.id && x.day && x.cents > 0 && envIds.has(x.fromId) && envIds.has(x.toId) && x.fromId !== x.toId).slice(0, FN_LIMITS.envelopeMoves),
 goals: fnList(f.goals).filter(named).map((x) => makeSavingsGoal(x, { id: x.id })).slice(0, FN_LIMITS.goals),
-debts: fnList(f.debts).filter(named).map((x) => makeDebt(x, { id: x.id })).slice(0, FN_LIMITS.debts),
+debts: repairCardLinks(fnList(f.debts).filter(named).map((x) => makeDebt(x, { id: x.id })).slice(0, FN_LIMITS.debts), accounts),
 wishes: fnList(f.wishes).filter(named).map((x) => makeWish(x, { id: x.id })).slice(0, FN_LIMITS.wishes),
 transfers: fnList(f.transfers).map((x) => makeTransfer(x, { id: x.id })).filter((x) => x.id && x.day && x.cents > 0 && acctIds.has(x.fromId) && acctIds.has(x.toId) && x.fromId !== x.toId).slice(0, FN_LIMITS.transfers),
 debtOrder: DEBT_ORDERS.includes(f.debtOrder) ? f.debtOrder : 'snowball',
@@ -8389,8 +8417,8 @@ const rows = [];
 const inMonth = (d) => monthOf(d) === month;
 for (const s of state.money.left.spends) if (inMonth(s.day)) rows.push({ kind: 'out', source: 'spend', id: s.id, day: s.day, cents: s.cents, note: s.note, envId: spendEnvId(state.finance, s), ownEnvId: s.envId || null, catId: s.catId || null, splitId: s.splitId || null, acctId: s.acctId || null });
 for (const r of state.finance.received) if (inMonth(r.day)) rows.push({ kind: 'in', source: 'in', id: r.id, day: r.day, cents: r.cents, note: r.note, acctId: r.acctId });
-for (const b of state.money.bills) b.paid.forEach((due, i) => { const d = (b.paidOn && b.paidOn[i]) || due; if (inMonth(d) && b.amountCents) rows.push({ kind: 'out', source: 'bill', id: `${b.id}-${due}`, day: d, cents: b.amountCents, note: b.name, icon: b.icon || '🧾' }); });
-for (const debt of state.finance.debts) for (const p of debt.payments) if (inMonth(p.day)) rows.push({ kind: 'out', source: 'debt', id: p.id, day: p.day, cents: p.cents, note: debt.name, icon: debt.icon || '💳' });
+for (const b of state.money.bills) b.paid.forEach((due, i) => { const d = (b.paidOn && b.paidOn[i]) || due; if (inMonth(d) && b.amountCents) rows.push({ kind: 'out', source: 'bill', id: `${b.id}-${due}`, day: d, cents: b.amountCents, note: b.name, icon: b.icon || '🧾', acctId: billAcctId(state, b) }); });
+for (const debt of state.finance.debts) for (const p of debt.payments) if (inMonth(p.day) && p.kind !== 'refund') rows.push({ kind: 'out', source: 'debt', id: p.id, day: p.day, cents: p.cents, note: debt.name, icon: debt.icon || '💳', acctId: p.acctId || null });
 rows.sort((a, b) => (a.day === b.day ? 0 : a.day < b.day ? 1 : -1));
 const total = (k) => rows.filter((r) => r.kind === k).reduce((n, r) => n + r.cents, 0);
 return { rows, inCents: total('in'), outCents: total('out') };
@@ -8433,10 +8461,10 @@ const left = target === null ? null : target - spent;
 return { spent, left, part: target ? Math.min(100, Math.round((spent / target) * 100)) : (target === 0 && spent > 0 ? 100 : 0), over: left !== null && left < 0, target, moved };
 }
 function setBalance(account, cents, day) {
-account.checks = [...account.checks.filter((c) => c.day !== day), { id: `c${day}`, day, cents }];
+account.checks = [...account.checks.filter((c) => c.day !== day), { id: `c${day}`, day, cents, at: stampAt() }];
 }
 function makeTransfer(f, { id }) {
-return { id: String(id || ''), day: fnDay(f.day), fromId: String(f.fromId || ''), toId: String(f.toId || ''), cents: fnCents(f.cents) || 0, note: fnText(f.note, 120) };
+return { id: String(id || ''), day: fnDay(f.day), fromId: String(f.fromId || ''), toId: String(f.toId || ''), cents: fnCents(f.cents) || 0, note: fnText(f.note, 120), ...(Number.isFinite(f.at) && f.at > 0 ? { at: Math.round(f.at) } : {}) };
 }
 function netWorth(state) {
 let have = 0;
@@ -8444,7 +8472,7 @@ let owe = 0;
 for (const a of state.finance.accounts) {
 if (a.closed) continue;
 const now = accountNow(state, a);
-if (a.kind === 'credit') owe += Math.abs(now);
+if (a.kind === 'credit') { if (!state.finance.debts.some((d) => d.cardAcctId === a.id)) owe += Math.abs(now); }
 else have += now;
 }
 for (const d of state.finance.debts) owe += d.balanceCents;
@@ -8498,25 +8526,103 @@ const from = addDays(d.nextDue, -cycle);
 const part = Math.max(0, Math.min(cycle, daysBetween(from, horizon || today)));
 return Math.round((min * part) / cycle);
 }
-function payDebt(debt, { day, cents, id }) {
+function payDebt(debt, { day, cents, id, acctId = null }) {
 const paid = Math.max(0, Math.min(cents, debt.balanceCents));
 if (!paid) return null;
 debt.balanceCents -= paid;
-debt.payments.unshift({ id, day, cents: paid, due: debt.nextDue || null });
+debt.payments.unshift({ id, day, cents: paid, due: debt.nextDue || null, at: stampAt(), ...(acctId ? { acctId } : {}) });
 if (debt.nextDue && debt.nextDue <= addDays(day, 20)) debt.nextDue = nextBillDate({ every: debt.every || 'monthly' }, debt.nextDue);
 return paid;
 }
-function settleDebtAutopay(debts, today, newPaymentId) {
+function debtMonthsOn(day, k) {
+const y = Number(day.slice(0, 4)); const m = Number(day.slice(5, 7)) - 1 + k; const d = Number(day.slice(8, 10));
+const yy = y + Math.floor(m / 12); const mm = ((m % 12) + 12) % 12;
+const last = new Date(Date.UTC(yy, mm + 1, 0)).getUTCDate();
+return `${yy}-${String(mm + 1).padStart(2, '0')}-${String(Math.min(d, last)).padStart(2, '0')}`;
+}
+function nextInterestDay(d, day) {
+const from = d.startDay || day;
+let k = 1;
+let x = debtMonthsOn(from, k);
+while (x <= day && k < 1200) { k += 1; x = debtMonthsOn(from, k); }
+return x;
+}
+function debtPayFrom(state, d) {
+const ok = (id) => id && (state.finance.accounts || []).some((a) => a.id === id && a.kind !== 'credit' && !a.closed);
+if (ok(d.payFromId)) return d.payFromId;
+const id = defaultAcctId(state);
+return ok(id) ? id : null;
+}
+function settleDebtAutopay(debts, today, newPaymentId, state = null) {
+return settleDebts(debts, today, newPaymentId, state).paid;
+}
+function settleDebts(debts, today, newPaymentId, state = null) {
 let n = 0;
+let changed = false;
 for (const d of debts) {
+if (!d.interestNext) { d.interestNext = nextInterestDay(d, today); changed = true; }
 let guard = 0;
-while (d.autopay && d.balanceCents > 0 && d.nextDue && d.nextDue <= today && !(d.autoDeclined || []).includes(d.nextDue) && guard++ < 60) {
-const due = d.nextDue;
-if (!payDebt(d, { day: due, cents: debtMinNow(d), id: newPaymentId() })) break;
+while (guard++ < 120) {
+const payDue = d.autopay && d.balanceCents > 0 && d.nextDue && d.nextDue <= today && !(d.autoDeclined || []).includes(d.nextDue) ? d.nextDue : null;
+const intDue = d.interestNext <= today ? d.interestNext : null;
+if (payDue && (!intDue || payDue <= intDue)) {
+if (!payDebt(d, { day: payDue, cents: debtMinNow(d), id: newPaymentId(), acctId: state ? debtPayFrom(state, d) : null })) break;
 n += 1;
+} else if (intDue) {
+const add = d.ratePct > 0 && d.balanceCents > 0 ? Math.round((d.balanceCents * d.ratePct) / 1200) : 0;
+if (add > 0) { d.balanceCents += add; d.charges.unshift({ id: newPaymentId(), day: intDue, cents: add, note: '', kind: 'interest' }); }
+d.interestNext = nextInterestDay(d, intDue);
+changed = true;
+} else break;
 }
 }
-return n;
+return { paid: n, changed: changed || n > 0 };
+}
+function repairCardLinks(debts, accounts) {
+for (const d of debts) {
+if (!d.cardAcctId || d.linkV === 2) continue;
+const a = accounts.find((x) => x.id === d.cardAcctId);
+if (a && d.linkDay && d.linkAt) a.checks = a.checks.filter((c) => !(c.day === d.linkDay && c.at && Math.abs(c.at - d.linkAt) < 10000));
+for (const c of d.charges) if (c.kind === 'card') d.balanceCents -= c.cents;
+for (const p of d.payments) if (p.kind === 'refund') d.balanceCents += p.cents;
+d.charges = d.charges.filter((c) => c.kind !== 'card');
+d.payments = d.payments.filter((p) => p.kind !== 'refund');
+d.balanceCents = Math.max(0, d.balanceCents);
+d.cardAcctId = null; d.linkDay = null; d.linkAt = null;
+}
+return debts;
+}
+function syncCardDebts(state) {
+const spends = (state.money && state.money.left && state.money.left.spends) || [];
+for (const d of state.finance.debts) {
+const linked = d.cardAcctId && state.finance.accounts.some((a) => a.id === d.cardAcctId);
+const want = new Map();
+if (linked && d.linkDay) {
+for (const s of spends) {
+if (s.acctId !== d.cardAcctId || !s.cents || !s.day) continue;
+if (s.day < d.linkDay || (s.day === d.linkDay && !(d.linkAt && s.at && s.at > d.linkAt))) continue;
+want.set(String(s.id), s);
+}
+}
+d.charges = d.charges.filter((c) => {
+if (c.kind !== 'card') return true;
+const s = want.get(c.spendId);
+if (s && s.cents === c.cents && s.day === c.day) { want.delete(c.spendId); return true; }
+d.balanceCents -= c.cents;
+return false;
+});
+d.payments = d.payments.filter((p) => {
+if (p.kind !== 'refund') return true;
+const s = want.get(p.spendId);
+if (s && -s.cents === p.cents && s.day === p.day) { want.delete(p.spendId); return true; }
+d.balanceCents += p.cents;
+return false;
+});
+for (const s of want.values()) {
+if (s.cents > 0) { d.balanceCents += s.cents; d.charges.unshift({ id: `cs-${s.id}`, day: s.day, cents: s.cents, note: s.note || '', kind: 'card', spendId: String(s.id) }); }
+else { d.balanceCents += s.cents; d.payments.unshift({ id: `cr-${s.id}`, day: s.day, cents: -s.cents, due: null, kind: 'refund', spendId: String(s.id) }); }
+}
+}
 }
 function unpayDebt(debt, paymentId) {
 const p = debt.payments.find((x) => x.id === paymentId);
@@ -8542,9 +8648,9 @@ return debt.payments.reduce((n, p) => n + Math.max(0, p.cents - (debt.minCents |
 }
 function debtHistory(debt) {
 const ev = [
-...debt.payments.map((p) => ({ kind: 'payment', id: p.id, day: p.day, cents: -p.cents })),
-...debt.charges.map((c) => ({ kind: 'charge', id: c.id, day: c.day, cents: c.cents, note: c.note })),
-].sort((a, b) => (a.day < b.day ? 1 : a.day > b.day ? -1 : 0));
+...debt.payments.map((p) => ({ kind: p.kind === 'refund' ? 'refund' : 'payment', id: p.id, day: p.day, cents: -p.cents, acctId: p.acctId || null })),
+...debt.charges.map((c) => ({ kind: c.kind === 'interest' ? 'interest' : c.kind === 'card' ? 'card' : 'charge', id: c.id, day: c.day, cents: c.cents, note: c.note })),
+].sort((a, b) => (a.day < b.day ? 1 : a.day > b.day ? -1 : (b.kind === 'interest') - (a.kind === 'interest')));
 let owed = debt.balanceCents;
 const rows = ev.map((e) => { const r = { ...e, owed }; owed -= e.cents; return r; });
 return { rows, start: { kind: 'start', day: debt.startDay, cents: debt.startCents, owed: debt.startCents } };
@@ -11038,7 +11144,7 @@ left: {
 amountCents: Number.isFinite(left.amountCents) ? Math.round(left.amountCents) : null,
 asOf: isDay(left.asOf) ? left.asOf : null,
 payday: isDay(left.payday) ? left.payday : null,
-spends: (list(left.spends) || []).filter((x) => x.id && isDay(x.day) && Number.isFinite(x.cents)).map((x) => ({ id: String(x.id), day: x.day, cents: Math.round(x.cents), note: str(x.note, 80), ...(x.envId ? { envId: String(x.envId) } : {}), ...(x.acctId ? { acctId: String(x.acctId) } : {}), ...(x.catId ? { catId: String(x.catId).slice(0, 40) } : {}), ...(x.splitId ? { splitId: String(x.splitId).slice(0, 40) } : {}) })).slice(0, 2000),
+spends: (list(left.spends) || []).filter((x) => x.id && isDay(x.day) && Number.isFinite(x.cents)).map((x) => ({ id: String(x.id), day: x.day, cents: Math.round(x.cents), note: str(x.note, 80), ...(x.envId ? { envId: String(x.envId) } : {}), ...(x.acctId ? { acctId: String(x.acctId) } : {}), ...(x.catId ? { catId: String(x.catId).slice(0, 40) } : {}), ...(x.splitId ? { splitId: String(x.splitId).slice(0, 40) } : {}), ...(Number.isFinite(x.at) && x.at > 0 ? { at: Math.round(x.at) } : {}) })).slice(0, 2000),
 chips: Array.isArray(left.chips) ? left.chips.filter((x) => x && x.id && Number.isFinite(x.cents) && x.cents > 0 && str(x.note, 40)).map((x) => ({ id: String(x.id), note: str(x.note, 40), cents: Math.round(x.cents), ...(x.envId ? { envId: String(x.envId) } : {}) })).slice(0, 8) : null,
 },
 categories: normaliseSpendCats(money.categories),
@@ -11359,6 +11465,77 @@ if (state.goals[0]) state.goals[0].twelve = { start: addDays(today, -23), weeks:
 state.today = { day: today, three: ['ext2', 'ext3'], closedDay: null };
 state.meta.lastOpenedDay = today;
 return state;
+}
+let toastTimer = null;
+let toastHost = null;
+function host() {
+if (!toastHost) {
+toastHost = el('div', { class: 'toast-host', role: 'status', 'aria-live': 'polite' });
+document.body.appendChild(toastHost);
+}
+return toastHost;
+}
+let toastUndo = null;
+document.addEventListener('keydown', (e) => {
+if (!toastUndo || !(e.ctrlKey || e.metaKey) || e.altKey || e.shiftKey || (e.key !== 'z' && e.key !== 'Z')) return;
+const tgt = e.target;
+if (tgt && (tgt.isContentEditable || /^(TEXTAREA|SELECT)$/.test(tgt.tagName) || (tgt.tagName === 'INPUT' && !/^(checkbox|radio|button|submit|range|color)$/.test(tgt.type)))) return;
+e.preventDefault();
+toastUndo();
+});
+function toast(message, { undo, action } = {}) {
+const box = host();
+clear(box);
+toastUndo = null;
+if (toastTimer) clearTimeout(toastTimer);
+const card = el('div', { class: 'toast' }, [el('span', { class: 'toast__text', text: message })]);
+let paused = false;
+const close = () => { clear(box); toastTimer = null; toastUndo = null; };
+const arm = () => {
+if (toastTimer) clearTimeout(toastTimer);
+toastTimer = setTimeout(() => { if (!paused) close(); }, 10000);
+};
+if (undo) {
+const run = () => { toastUndo = null; undo(); clear(box); toast(t('undo.done')); };
+toastUndo = run;
+card.appendChild(el('button', {
+class: 'btn btn--quiet toast__undo', type: 'button', text: t('undo.undo'), title: t('undo.shortcut'),
+onClick: run,
+}));
+}
+if (action) {
+card.appendChild(el('button', { class: 'btn btn--quiet toast__undo', type: 'button', text: action.label, onClick: () => { clear(box); action.run(); } }));
+}
+card.addEventListener('pointerenter', () => { paused = true; });
+card.addEventListener('pointerleave', () => { paused = false; arm(); });
+card.addEventListener('focusin', () => { paused = true; });
+card.addEventListener('focusout', () => { paused = false; arm(); });
+box.appendChild(card);
+arm();
+}
+function download(name, text, type = 'application/json') {
+const blob = new Blob([text], { type });
+const url = URL.createObjectURL(blob);
+const link = el('a', { href: url, download: name, class: 'visually-hidden' });
+document.body.appendChild(link);
+link.click();
+setTimeout(() => { URL.revokeObjectURL(url); link.remove(); }, 1000);
+}
+function palettePicker(name, current, onPick) {
+return el('fieldset', { class: 'choices' }, [
+el('legend', { class: 'choices__legend', text: t('look.palette') }),
+el('div', { class: 'palpick' }, PALETTES.map((v) => el('label', { class: 'choice palchoice' }, [
+el('span', { class: `palprev palprev--${v}`, 'aria-hidden': 'true' }, [
+el('span', { class: 'palprev__banner' }),
+el('span', { class: 'palprev__tiles' }, [1, 2, 3, 4, 5].map((n) => el('span', { class: `palprev__tile palprev__tile--${n}` }))),
+el('span', { class: 'palprev__btn' }),
+]),
+el('span', { class: 'palchoice__label' }, [
+el('input', { type: 'radio', name, value: v, checked: v === current, onChange: () => onPick(v) }),
+el('span', { text: t(`look.palette.${v}`) }),
+]),
+]))),
+]);
 }
 function takeFromDump(state, id) {
 if (id) state.inbox = state.inbox.filter((x) => x.id !== id);
@@ -13200,7 +13377,7 @@ e.preventDefault();
 const cents = parseAmount(amount.value, currencyOf(ctx.state.money));
 if (!cents) { amount.focus(); return; }
 close();
-ctx.commit((s) => { s.money.left.spends.unshift({ id: newId('sp'), day: today, cents, note: note.value.trim().slice(0, 80), ...(env && env.value ? { envId: env.value } : {}) }); }, t('left.spentToast', { amount: money(ctx, cents) }));
+ctx.commit((s) => { s.money.left.spends.unshift({ id: newId('sp'), day: today, at: Date.now(), cents, note: note.value.trim().slice(0, 80), ...(env && env.value ? { envId: env.value } : {}) }); }, t('left.spentToast', { amount: money(ctx, cents) }));
 },
 }, [
 el('label', { class: 'label', for: 'ds-amount', text: t('left.spendAmount') }), amount,
@@ -13486,7 +13663,7 @@ const tapCard = l ? el('section', { class: 'card dashcard', 'aria-labelledby': '
 el('div', { class: 'dashcard__head' }, [el('h2', { class: 'block__title grow', id: 'dash-tap', text: t('dash.tap') }), el('button', { class: 'linkbtn', type: 'button', id: 'chips-edit', text: t('chips.edit'), onClick: () => openChipsSheet(ctx) })]),
 taps.length ? el('div', { class: 'row wrap' }, taps.map((x, n) => el('button', {
 class: 'dashtap', type: 'button', id: `dash-tap-${n}`,
-onClick: () => ctx.commit((s) => { s.money.left.spends.unshift({ id: newId('sp'), day: today, cents: x.cents, note: x.note, ...(x.envId ? { envId: x.envId } : {}) }); }, t('left.spentToast', { amount: money(ctx, x.cents) })),
+onClick: () => ctx.commit((s) => { s.money.left.spends.unshift({ id: newId('sp'), day: today, at: Date.now(), cents: x.cents, note: x.note, ...(x.envId ? { envId: x.envId } : {}) }); }, t('left.spentToast', { amount: money(ctx, x.cents) })),
 }, `${x.note} ${money(ctx, x.cents)}`))) : el('p', { class: 'quiet small', text: t('dash.tapEmpty') }),
 ]) : null;
 const bills = ctx.state.money.bills.filter((b) => !b.done && b.nextDue).sort((a, b) => (a.nextDue < b.nextDue ? -1 : 1)).slice(0, 3);
@@ -22787,7 +22964,7 @@ if (placed() !== total) { status.textContent = t('split.errBalance'); return; }
 close();
 const splitId = newId('spl');
 ctx.commit((s) => {
-s.money.left.spends.unshift(...used.map((p) => ({ id: newId('sp'), day, cents: refund ? -p.cents : p.cents, note, catId: p.catId, splitId, ...(acctId ? { acctId } : {}) })));
+s.money.left.spends.unshift(...used.map((p) => ({ id: newId('sp'), day, cents: refund ? -p.cents : p.cents, note, catId: p.catId, splitId, at: Date.now(), ...(acctId ? { acctId } : {}) })));
 }, t('split.saved', { amount: money(ctx, total), n: used.length }));
 afterSave(ctx);
 } })]),
@@ -22811,7 +22988,7 @@ const save = (catId) => {
 const cents = entry.cents();
 if (!(cents > 0)) return;
 const refund = addDraft.refund;
-const x = { id: newId('sp'), day: addDraft.day || today, cents: refund ? -cents : cents, note: addDraft.note.trim().slice(0, 80), catId, ...(addDraft.acctId ? { acctId: addDraft.acctId } : {}) };
+const x = { id: newId('sp'), day: addDraft.day || today, cents: refund ? -cents : cents, note: addDraft.note.trim().slice(0, 80), catId, at: Date.now(), ...(addDraft.acctId ? { acctId: addDraft.acctId } : {}) };
 ctx.commit((s) => { s.money.left.spends.unshift(x); }, t(refund ? 'add.refundSaved' : 'add.saved', { amount: money(ctx, cents), category: catName(ctx, catId) }));
 afterSave(ctx);
 };
@@ -22972,7 +23149,7 @@ close();
 ctx.commit((s) => {
 if (once && arrived.get()) {
 s.finance.incomes = s.finance.incomes.filter((y) => y.id !== d.id);
-s.finance.received.unshift(makeReceived({ day, cents, note: label, acctId: acct.value || null }, { id: newId('rc') }));
+s.finance.received.unshift(makeReceived({ day, cents, note: label, acctId: acct.value || null, at: Date.now() }, { id: newId('rc') }));
 return;
 }
 const isRegular = !once && regular.get();
@@ -23117,14 +23294,14 @@ const d = day.value || today;
 const id = row ? row.id : newId(pick === 'out' ? 'sp' : 'rc');
 ctx.commit((s) => {
 if (pick === 'out') {
-const x = { id, day: d, cents: neg ? -cents : cents, note: note.value.trim().slice(0, 80), ...(env.value ? { envId: env.value } : {}), ...(acct.value ? { acctId: acct.value } : {}), ...(cat.value ? { catId: cat.value } : {}), ...(row && row.splitId ? { splitId: row.splitId } : {}) };
+const x = { id, day: d, cents: neg ? -cents : cents, note: note.value.trim().slice(0, 80), ...(env.value ? { envId: env.value } : {}), ...(acct.value ? { acctId: acct.value } : {}), ...(cat.value ? { catId: cat.value } : {}), ...(row && row.splitId ? { splitId: row.splitId } : {}), at: (row && s.money.left.spends.find((y) => y.id === id)?.at) || Date.now() };
 const i = s.money.left.spends.findIndex((y) => y.id === id);
 if (i >= 0) s.money.left.spends[i] = x; else s.money.left.spends.unshift(x);
 const w = wish && s.finance.wishes.find((y) => y.id === wish.id);
 if (w) { w.status = 'bought'; w.decided = today; }
 } else {
 const old = s.finance.received.find((y) => y.id === id);
-const x = makeReceived({ day: d, cents, note: note.value, incomeId: old ? old.incomeId : null, due: old ? old.due : null, acctId: acct.value || null }, { id });
+const x = makeReceived({ day: d, cents, note: note.value, incomeId: old ? old.incomeId : null, due: old ? old.due : null, acctId: acct.value || null, at: (old && old.at) || Date.now() }, { id });
 const i = s.finance.received.findIndex((y) => y.id === id);
 if (i >= 0) s.finance.received[i] = x; else s.finance.received.unshift(x);
 }
@@ -23396,7 +23573,7 @@ const cents = fnAmount(ctx, amount.value);
 if (from.value === to.value) { warn.textContent = t('fn.tr.same'); warn.hidden = false; return; }
 if (!cents) { amount.focus(); return; }
 close();
-const tr = makeTransfer({ day: day.value || today, fromId: from.value, toId: to.value, cents }, { id: newId('tr') });
+const tr = makeTransfer({ day: day.value || today, fromId: from.value, toId: to.value, cents, at: Date.now() }, { id: newId('tr') });
 ctx.commit((s) => { s.finance.transfers.unshift(tr); }, t('fn.tr.done', { amount: money(ctx, cents) }));
 },
 }, [
@@ -23463,6 +23640,24 @@ const rate = hkInput('db-rate', { type: 'text', inputmode: 'decimal', maxlength:
 const cardBox = el('input', { type: 'checkbox', id: 'db-card', checked: d.card });
 const card = { node: el('label', { class: 'checkrow', for: 'db-card' }, [cardBox, el('span', { class: 'switchrow__text' }, [el('span', { text: t('fn.db.card') }), el('span', { class: 'switchrow__body', text: t('fn.db.cardBody') })])]), get: () => cardBox.checked };
 const auto = fnSwitch('db-auto', t('fn.db.autopay'), t('fn.db.autopayBody'), d.autopay);
+const accts = ctx.state.finance.accounts;
+const payOpts = accts.filter((a) => a.kind !== 'credit' && (!a.closed || a.id === d.payFromId)).map((a) => [a.id, a.name]);
+const payFrom = hkSelect('db-payfrom', payOpts, debtPayFrom(ctx.state, d) || (payOpts[0] || [''])[0]);
+const cardOpts = [['', t('fn.db.cardAcctNone')], ...accts.filter((a) => a.kind === 'credit' && (!a.closed || a.id === d.cardAcctId)).map((a) => [a.id, a.name])];
+const cardAcct = hkSelect('db-cardacct', cardOpts, d.cardAcctId || '');
+const owedOn = (id) => { const a = accts.find((y) => y.id === id); return a ? -accountNow(ctx.state, a) : 0; };
+const whichBal = hkSelect('db-cardbal', [['card', ''], ['debt', '']], 'card');
+const whichBox = el('div', { class: 'stack stack--tight', id: 'db-cardbal-box' }, [el('label', { class: 'label', for: 'db-cardbal', text: t('fn.db.cardBal') }), whichBal, el('p', { class: 'quiet small', text: t('fn.db.cardBalBody') })]);
+const paintWhich = () => {
+const id = cardAcct.value;
+whichBox.hidden = !id || id === d.cardAcctId;
+if (whichBox.hidden) return;
+whichBal.options[0].textContent = t('fn.db.cardBalCard', { amount: money(ctx, owedOn(id)) });
+whichBal.options[1].textContent = t('fn.db.cardBalDebt', { amount: money(ctx, fnAmount(ctx, balance.value) || 0) });
+};
+cardAcct.addEventListener('change', paintWhich);
+balance.addEventListener('input', paintWhich);
+paintWhich();
 const typeSel = hkSelect('db-type', ['fixed', 'percent'].map((x) => [x, t(`fn.db.minType.${x}`)]), d.minType);
 const holdSel = hkSelect('db-hold', DEBT_HOLDS.map((x) => [x, t(`fn.db.hold.${x}`)]), d.hold);
 typeSel.addEventListener('change', () => paint());
@@ -23486,12 +23681,27 @@ class: 'stack',
 onSubmit: (e) => {
 e.preventDefault();
 if (!name.value.trim()) { name.focus(); return; }
-const bal = fnAmount(ctx, balance.value);
+let bal = fnAmount(ctx, balance.value);
 if (bal === null) { balance.focus(); return; }
 close();
+const linkTo = cardAcct.value || null;
+const newLink = linkTo && linkTo !== d.cardAcctId;
+const useCard = newLink && whichBal.value === 'card';
+if (useCard) bal = Math.max(0, owedOn(linkTo));
 const restart = !existing || bal !== d.balanceCents;
-const x = makeDebt({ ...d, name: name.value, balanceCents: bal, minType: typeSel.value, minCents: fnAmount(ctx, min.value), minPct: pct.value.replace(',', '.'), minFloorCents: fnAmount(ctx, floor.value), every: every.value, ratePct: rate.value.replace(',', '.'), nextDue: due.value, card: card.get(), hold: holdSel.value, autopay: auto.get(), ...(restart ? { startCents: bal, startDay: today } : {}) }, { id: d.id });
-ctx.commit((s) => fnSave(s.finance.debts, x), existing ? t('fn.db.saved', { name: x.name }) : t('fn.db.added', { name: x.name }));
+const now = Date.now();
+const x = makeDebt({ ...d, payFromId: payFrom.value || null, cardAcctId: linkTo, linkV: linkTo ? 2 : null, ...(newLink ? { linkDay: today, linkAt: now } : {}), ...(restart ? { interestNext: null } : {}), name: name.value, balanceCents: bal, minType: typeSel.value, minCents: fnAmount(ctx, min.value), minPct: pct.value.replace(',', '.'), minFloorCents: fnAmount(ctx, floor.value), every: every.value, ratePct: rate.value.replace(',', '.'), nextDue: due.value, card: card.get(), hold: holdSel.value, autopay: auto.get(), ...(restart ? { startCents: bal, startDay: today } : {}) }, { id: d.id });
+ctx.commit((s) => {
+fnSave(s.finance.debts, x);
+const ca = linkTo && (newLink || restart) && s.finance.accounts.find((y) => y.id === linkTo);
+if (ca) {
+if (!useCard) setBalance(ca, -bal, today);
+const sd = s.finance.debts.find((y) => y.id === x.id);
+sd.linkDay = today; sd.linkAt = now;
+sd.charges = sd.charges.filter((c) => c.kind !== 'card');
+sd.payments = sd.payments.filter((p) => p.kind !== 'refund');
+}
+}, existing ? t('fn.db.saved', { name: x.name }) : t('fn.db.added', { name: x.name }));
 },
 }, [
 field('db-name', t('fn.db.name'), name),
@@ -23502,6 +23712,9 @@ field('db-every', t('fn.db.everyLabel'), every),
 field('db-due', t('fn.db.due'), due),
 field('db-rate', t('fn.db.rate'), rate, t('fn.db.rateBody')),
 card.node,
+payOpts.length ? field('db-payfrom', t('fn.db.payFrom'), payFrom, t('fn.db.payFromBody')) : null,
+cardOpts.length > 1 ? field('db-cardacct', t('fn.db.cardAcct'), cardAcct, t('fn.db.cardAcctBody')) : null,
+cardOpts.length > 1 ? whichBox : null,
 field('db-hold', t('fn.db.hold'), holdSel, holdBody),
 auto.node,
 existing ? el('button', { class: 'btn btn--quiet', type: 'button', id: 'db-delete', text: t('fn.db.remove'), onClick: () => { close(); ctx.commit((s) => { s.finance.debts = s.finance.debts.filter((y) => y.id !== d.id); }, t('fn.db.removed', { name: d.name })); } }) : null,
@@ -23514,6 +23727,8 @@ const open = ctx.state.finance.debts.filter((x) => x.balanceCents > 0 || x.id ==
 const which = hkSelect('db-payment-which', open.map((x) => [x.id, x.name]), debtId);
 const amount = fnMoneyIn('db-payment-amount', null);
 const day = hkInput('db-payment-day', { type: 'date', value: today });
+const fromOpts = [...ctx.state.finance.accounts.filter((a) => a.kind !== 'credit' && !a.closed).map((a) => [a.id, a.name]), ['', t('fn.db.noAccount')]];
+const from = hkSelect('db-payment-from', fromOpts, '');
 const useMin = el('button', { class: 'btn btn--outline', type: 'button', id: 'db-pay-min' });
 const coverBox = el('input', { type: 'checkbox', id: 'db-payment-covers', checked: true });
 const coverText = el('span');
@@ -23521,6 +23736,7 @@ const cover = el('label', { class: 'checkrow', for: 'db-payment-covers' }, [cove
 const debt = () => ctx.state.finance.debts.find((x) => x.id === which.value);
 const paint = () => {
 const d = debt();
+from.value = d ? debtPayFrom(ctx.state, d) || '' : '';
 const min = d ? debtMinNow(d) : 0;
 useMin.textContent = t('fn.db.useMin', { amount: money(ctx, min) });
 useMin.hidden = !min;
@@ -23543,7 +23759,7 @@ const covers = !cover.hidden && coverBox.checked;
 ctx.commit((s) => {
 const x = s.finance.debts.find((y) => y.id === d.id);
 const next = x.nextDue;
-payDebt(x, { day: day.value || today, cents, id: newId('dp') });
+payDebt(x, { day: day.value || today, cents, id: newId('dp'), acctId: from.value || null });
 if (!covers) x.nextDue = next;
 }, t('fn.db.paid', { amount: money(ctx, Math.min(cents, d.balanceCents)) }));
 },
@@ -23551,6 +23767,7 @@ if (!covers) x.nextDue = next;
 hkField('db-payment-which', t('fn.db.which'), which),
 el('div', { class: 'stack stack--tight' }, [el('label', { class: 'label', for: 'db-payment-amount', text: t('fn.db.amountPaid') }), amount, el('div', {}, [useMin])]),
 hkField('db-payment-day', t('fn.in.date'), day),
+fromOpts.length > 1 ? hkField('db-payment-from', t('fn.db.paidFrom'), from) : null,
 cover,
 el('button', { class: 'btn btn--primary btn--block', type: 'submit', id: 'db-payment-save', text: t('fn.db.paySave') }),
 el('p', { class: 'quiet small', text: t('fn.db.payNote') }),
@@ -23587,9 +23804,9 @@ const added = d.charges.reduce((n, c) => n + c.cents, 0);
 const sign = (c) => `${c < 0 ? '−' : '+'}${money(ctx, Math.abs(c))}`;
 const line = (r, close) => el('li', { class: 'achist__row', id: r.id ? `dh-${r.id}` : null }, [
 el('div', { class: 'achist__top' }, [
-el('span', { class: 'grow', text: r.kind === 'start' ? t('fn.db.hStart') : r.kind === 'payment' ? t('fn.db.hPayment') : r.note || t('fn.db.hCharge') }),
-el('strong', { class: r.kind === 'payment' ? 'is-in' : r.kind === 'charge' ? 'is-out' : '', text: r.kind === 'start' ? money(ctx, r.cents) : sign(r.cents) }),
-r.kind === 'start' ? null : (() => {
+el('span', { class: 'grow', text: r.kind === 'start' ? t('fn.db.hStart') : r.kind === 'payment' ? t('fn.db.hPayment') : r.kind === 'interest' ? t('fn.db.hInterest') : r.note || t(r.kind === 'charge' ? 'fn.db.hCharge' : `fn.db.hKind.${r.kind}`) }),
+el('strong', { class: r.cents < 0 && r.kind !== 'start' ? 'is-in' : r.kind !== 'start' ? 'is-out' : '', text: r.kind === 'start' ? money(ctx, r.cents) : sign(r.cents) }),
+r.kind === 'start' || r.kind === 'card' || r.kind === 'refund' ? null : (() => {
 const label = t('fn.db.hRemove', { amount: money(ctx, Math.abs(r.cents)), when: longDate(r.day, true) });
 const b = el('button', { class: 'iconbtn dashbill__btn dashbill__btn--quiet', type: 'button', id: `dh-remove-${r.id}`, 'aria-label': label, title: label, onClick: () => {
 close();
@@ -23600,7 +23817,7 @@ return b;
 })(),
 ]),
 el('div', { class: 'achist__sub' }, [
-el('span', { class: `dashkind dashkind--${r.kind === 'payment' ? 'in' : r.kind === 'charge' ? 'debt' : 'start'}`, text: t(`fn.db.hKind.${r.kind}`) }),
+el('span', { class: `dashkind dashkind--${r.kind === 'payment' || r.kind === 'refund' ? 'in' : r.kind === 'start' ? 'start' : 'debt'}`, text: t(`fn.db.hKind.${r.kind}`) }),
 el('span', { class: 'quiet small grow', text: r.day ? longDate(r.day, true) : '' }),
 el('span', { class: 'quiet small', text: t('fn.db.hOwed', { amount: money(ctx, r.owed) }) }),
 ]),
@@ -25122,7 +25339,7 @@ el('span', { class: 'toggle', 'aria-hidden': 'true' }),
 return el('div', { class: 'lookgrid' }, [
 box('look-appearance', '🎨', 1, [
 pick('theme', THEMES, 'look.theme'),
-pick('palette', PALETTES, 'look.palette'),
+palettePicker('palette', s.palette || 'rainbow', (v) => ctx.commit((st) => { st.settings.palette = v; })),
 pick('size', SIZES, 'look.size'),
 pick('font', FONTS, 'look.font'),
 choiceGroup('motion', t('look.motion'), [['auto', t('look.motion.auto')], ['reduce', t('look.motion.reduce')]],
@@ -25314,10 +25531,10 @@ e.target.value = '';
 }
 function renderOnboarding(ctx) {
 const m = ctx.state.money;
-const draft = { name: ctx.state.settings.name, money: { currency: m.currency, ownSymbol: m.ownSymbol, ownSuffix: m.ownSuffix }, sections: { ...ctx.state.settings.sections } };
+const draft = { theme: ctx.state.settings.theme, palette: ctx.state.settings.palette || 'rainbow', name: ctx.state.settings.name, money: { currency: m.currency, ownSymbol: m.ownSymbol, ownSuffix: m.ownSuffix }, sections: { ...ctx.state.settings.sections } };
 let step = 1;
 const paint = () => {
-const body = step === 1 ? stepName() : step === 2 ? stepCurrency() : stepSections();
+const body = step === 1 ? stepName() : step === 2 ? stepCurrency() : step === 3 ? stepLook() : stepSections();
 $('#app').className = '';
 setChildren($('#app'), [el('main', { class: 'onb' }, [el('div', { class: 'onb__card stack' }, body)])]);
 const focus = $('.onb h1');
@@ -25357,6 +25574,25 @@ el('button', { class: 'btn btn--primary', type: 'button', text: t('onb.next'), o
 ]),
 ];
 };
+const onbChoices = (name, legend, options, current, onPick) => el('fieldset', { class: 'choices' }, [
+el('legend', { class: 'choices__legend', text: legend }),
+el('div', { class: 'choices__row' }, options.map(([value, label]) => el('label', { class: 'choice' }, [
+el('input', { type: 'radio', name, value, checked: value === current, onChange: () => onPick(value) }),
+el('span', { text: label }),
+]))),
+]);
+const stepLook = () => [
+el('h1', { class: 'onb__title', tabindex: '-1', text: t('onb.lookTitle') }),
+el('p', { class: 'quiet', text: t('onb.lookLede') }),
+onbChoices('onb-theme', t('look.theme'), ['dark', 'light', 'auto'].map((v) => [v, t(`look.theme.${v}`)]), draft.theme,
+(v) => { draft.theme = v; document.documentElement.setAttribute('data-theme', v); }),
+palettePicker('onb-palette', draft.palette, (v) => { draft.palette = v; document.documentElement.setAttribute('data-palette', v); }),
+el('p', { class: 'quiet small', text: t('onb.lookLater') }),
+el('div', { class: 'row' }, [
+el('button', { class: 'btn btn--quiet', type: 'button', text: t('onb.back'), onClick: () => { step = 2; paint(); } }),
+el('button', { class: 'btn btn--primary', type: 'button', text: t('onb.next'), onClick: () => { step = 4; paint(); } }),
+]),
+];
 const stepSections = () => [
 el('h1', { class: 'onb__title', tabindex: '-1', text: t('onb.sectionsTitle') }),
 el('p', { class: 'quiet', text: t('onb.sectionsLede') }),
@@ -25369,7 +25605,7 @@ onChange: (e) => { draft.sections[s.id] = e.target.checked; },
 }),
 ]))),
 el('div', { class: 'row' }, [
-el('button', { class: 'btn btn--quiet', type: 'button', text: t('onb.back'), onClick: () => { step = 2; paint(); } }),
+el('button', { class: 'btn btn--quiet', type: 'button', text: t('onb.back'), onClick: () => { step = 3; paint(); } }),
 el('button', {
 class: 'btn btn--primary', type: 'button', text: t('onb.start'),
 onClick: () => ctx.finishOnboarding(draft),
@@ -25632,6 +25868,7 @@ commit(mutate, undoLabel, { action } = {}) {
 const before = clone(state);
 const next = clone(state);
 mutate(next);
+if (next.finance) syncCardDebts(next);
 if (config.target === 'demo') {
 const check = demoCheck(before, next, config.demoLimit || 40);
 if (!check.allowed) { render(); demoLimitToast(ctx); return; }
@@ -25649,6 +25886,7 @@ settleBills();
 replaceState(next, message) {
 const before = clone(state);
 state = normalise({ ...next, onboarded: true });
+syncCardDebts(state);
 persist();
 render(true);
 toast(message, { undo: () => { state = before; persist(); render(true); } });
@@ -25673,6 +25911,8 @@ ctx.commit((s) => {
 s.onboarded = true;
 s.meta.lastOpenedDay = todayFrom();
 s.settings.name = draft.name;
+if (draft.theme) s.settings.theme = draft.theme;
+if (draft.palette) s.settings.palette = draft.palette;
 s.settings.sections = { ...s.settings.sections, ...draft.sections };
 if (draft.money) Object.assign(s.money, draft.money);
 });
@@ -25748,15 +25988,16 @@ function settleBills() {
 if (!state.onboarded) return;
 const today = todayFrom();
 const copy = clone(state);
-const n = settleAutopay(copy.money.bills, today) + settleDebtAutopay(copy.finance.debts, today, () => 'x');
-if (n) ctx.commit((s) => { settleAutopay(s.money.bills, today); settleDebtAutopay(s.finance.debts, today, () => newId('dp')); }, t(n === 1 ? 'bill.autoPaid1' : 'bill.autoPaidN', { n }));
+const debts = settleDebts(copy.finance.debts, today, () => 'x', copy);
+const n = settleAutopay(copy.money.bills, today) + debts.paid;
+if (n || debts.changed) ctx.commit((s) => { settleAutopay(s.money.bills, today); settleDebts(s.finance.debts, today, () => newId('dp'), s); }, n ? t(n === 1 ? 'bill.autoPaid1' : 'bill.autoPaidN', { n }) : null);
 }
 setInterval(() => checkHeadsUps(ctx), 20000);
 setTimeout(() => checkHeadsUps(ctx), 3000);
 window.__alp = ctx;
 }
 (function(){
-start({"target":"demo","channel":"release","buildId":"8f6fdad","version":"1.0.0","supportEmail":"info@theorganizedclub.com","demoLimit":40,"buyUrl":""});
+start({"target":"demo","channel":"release","buildId":"202612021629","version":"1.0.0","supportEmail":"info@theorganizedclub.com","demoLimit":40,"buyUrl":""});
 })();
 })();</script>
 </body>
