@@ -6,8 +6,8 @@
 <meta name="color-scheme" content="dark light">
 <title>Life Planner</title>
 <meta name="description" content="A calm life planner for ADHD brains, for the days that don't go to plan.">
-<link rel="icon" href="./icons/icon-192.png?v=202612021629">
-<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png?v=202612021629">
+<link rel="icon" href="./icons/icon-192.png?v=4fbac3b">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png?v=4fbac3b">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Life Planner">
@@ -8233,12 +8233,10 @@ if (p.acctId === a.id) ev.push({ kind: 'debt', id: p.id, day: p.day, at: p.at, c
 if (d.cardAcctId === a.id && p.acctId !== a.id) ev.push({ kind: 'debt', id: `${p.id}:card`, day: p.day, at: p.at, cents: p.cents, note: d.name });
 }
 for (const c of a.checks) ev.push({ kind: 'check', id: c.id, day: c.day, at: c.at, set: c.cents });
-const isCheck = (e) => e.kind === 'check';
+const rank = (e) => (e.at ? e.at : e.kind === 'check' ? Number.MAX_SAFE_INTEGER : 0);
 ev.sort((x, y) => {
 if (x.day !== y.day) return x.day < y.day ? -1 : 1;
-if (isCheck(x) === isCheck(y)) return 0;
-if (x.at && y.at && x.at !== y.at) return x.at - y.at;
-return isCheck(x) - isCheck(y);
+return rank(x) - rank(y);
 });
 let bal = a.startCents || 0;
 let inC = 0; let outC = 0; let fixed = 0;
@@ -25997,7 +25995,7 @@ setTimeout(() => checkHeadsUps(ctx), 3000);
 window.__alp = ctx;
 }
 (function(){
-start({"target":"demo","channel":"release","buildId":"202612021629","version":"1.0.0","supportEmail":"info@theorganizedclub.com","demoLimit":40,"buyUrl":""});
+start({"target":"demo","channel":"release","buildId":"4fbac3b","version":"1.0.0","supportEmail":"info@theorganizedclub.com","demoLimit":40,"buyUrl":""});
 })();
 })();</script>
 </body>
